@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal portfolio and introduction website">
+  <meta name="theme-color" content="#090909">
+  <title>Portfolio | Your Name</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Noto+Sans+Thai:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="scanlines" aria-hidden="true"></div>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="กลับหน้าแรก"><span class="brand-mark">S</span><span>PORTFOLIO<span class="brand-dot">.</span></span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="เปิดเมนู" aria-expanded="false"><span></span><span></span><span></span></button>
+    <nav class="nav" id="mainNav">
+      <a href="#home" class="nav-link active">หน้าหลัก <small>01</small></a>
+      <a href="#about" class="nav-link">เกี่ยวกับผม <small>02</small></a>
+      <a href="#education" class="nav-link">การศึกษา <small>03</small></a>
+      <a href="#skills" class="nav-link">ทักษะ <small>04</small></a>
+      <a href="#projects" class="nav-link">ผลงาน <small>05</small></a>
+      <a href="#contact" class="nav-link">ติดต่อ <small>06</small></a>
+    </nav>
+    <div class="status"><i></i> AVAILABLE TO LEARN</div>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-grid"></div>
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="red-line"></span> PERSONAL PORTFOLIO / 2026</p>
+        <p class="hero-kicker">HELLO, I'M</p>
+        <h1>YOUR<br><span>NAME</span><b class="cursor">_</b></h1>
+        <p class="hero-role">COMPUTER SCIENCE STUDENT <span>/</span> DEVELOPER IN PROGRESS</p>
+        <p class="hero-desc">นักศึกษาวิทยาการคอมพิวเตอร์ที่สนใจการพัฒนาเว็บไซต์ การเขียนโปรแกรม และการสร้างสรรค์โปรเจกต์ด้วยเทคโนโลยี พร้อมเรียนรู้สิ่งใหม่และพัฒนาทักษะอย่างต่อเนื่อง</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#projects">สำรวจผลงาน <span>↗</span></a>
+          <a class="btn btn-ghost" href="#contact">ติดต่อผม</a>
+        </div>
+      </div>
+      <div class="hero-visual" aria-label="รูปโปรไฟล์">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <img class="hero-photo" src="images/profile.jpg" alt="รูปโปรไฟล์ของผม">
+        <div class="visual-tag tag-top">PROFILE_01 <b>ONLINE</b></div>
+        <div class="visual-tag tag-bottom">UDON THANI / TH</div>
+        <div class="crosshair cross-a">+</div><div class="crosshair cross-b">+</div>
+      </div>
+      <div class="hero-index">01 <span>/</span> 06</div>
+      <a class="scroll-hint" href="#about"><span></span> SCROLL TO EXPLORE</a>
+    </section>
+
+    <section class="section content-section" id="about">
+      <div class="section-heading"><p class="eyebrow">01 / INTRODUCTION</p><h2>ABOUT <span>ME.</span></h2></div>
+      <div class="about-layout">
+        <div class="about-stamp"><span>CS</span><small>LEARN<br>BUILD<br>IMPROVE</small></div>
+        <div class="about-text">
+          <h3>สวัสดีครับ<span class="red">.</span></h3>
+          <p>ผมเป็นนักศึกษาชั้นปีที่ 3 สาขาวิทยาการคอมพิวเตอร์ มหาวิทยาลัยราชภัฏอุดรธานี มีความสนใจด้านเทคโนโลยีและการพัฒนาซอฟต์แวร์ โดยได้เรียนรู้พื้นฐานการพัฒนาเว็บไซต์ด้วย HTML และ CSS รวมถึงการจัดการฐานข้อมูลและการเขียน SQL</p>
+          <p>ผมชอบเรียนรู้ผ่านการลงมือทำ ทดลองสร้างผลงาน และนำความรู้จากการเรียนมาประยุกต์ใช้กับโปรเจกต์ของตัวเอง ปัจจุบันยังเปิดกว้างต่อสายงานด้านเทคโนโลยี และพร้อมพัฒนาทักษะใหม่ ๆ อยู่เสมอ</p>
+          <div class="quick-facts">
+            <div><small>LEVEL</small><strong>YEAR 3</strong></div>
+            <div><small>FIELD</small><strong>COMPUTER SCIENCE</strong></div>
+            <div><small>LANGUAGE</small><strong>THAI / ENGLISH</strong></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section content-section alt-section" id="education">
+      <div class="section-heading"><p class="eyebrow">02 / ACADEMIC BACKGROUND</p><h2>EDU<span>CATION.</span></h2></div>
+      <div class="timeline">
+        <div class="timeline-line"></div>
+        <article class="timeline-card">
+          <div class="timeline-date">CURRENT STUDY</div>
+          <div class="timeline-body"><p class="card-label">UNIVERSITY</p><h3>มหาวิทยาลัยราชภัฏอุดรธานี</h3><p>สาขาวิทยาการคอมพิวเตอร์ (Computer Science)</p><p class="muted">กำลังศึกษาอยู่ชั้นปีที่ 3</p></div>
+          <div class="timeline-number">01</div>
+        </article>
+        <div class="coursework">
+          <p class="card-label">RELEVANT COURSEWORK</p>
+          <div class="course-grid">
+            <div class="course"><span>01</span><strong>Web Development</strong><small>พื้นฐานการสร้างเว็บไซต์ด้วย HTML / CSS</small></div>
+            <div class="course"><span>02</span><strong>Database</strong><small>พื้นฐานฐานข้อมูลและการทดลองเขียน SQL</small></div>
+            <div class="course"><span>03</span><strong>Software Engineering</strong><small>หลักการและกระบวนการพัฒนาซอฟต์แวร์</small></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section content-section" id="skills">
+      <div class="section-heading"><p class="eyebrow">03 / CAPABILITIES</p><h2>MY <span>SKILLS.</span></h2></div>
+      <p class="section-intro">ทักษะที่ได้เรียนรู้และฝึกฝนจากการเรียนและการทดลองทำโปรเจกต์</p>
+      <div class="skills-grid">
+        <article class="skill-card"><div class="skill-icon">&lt;/&gt;</div><p class="card-label">WEB</p><h3>HTML & CSS</h3><p>มีพื้นฐานการสร้างและจัดรูปแบบเว็บไซต์ สามารถนำไปใช้ทำหน้าเว็บแนะนำตัวและหน้าเว็บเบื้องต้นได้</p><div class="skill-bar"><i style="width:65%"></i></div><small>FOUNDATION</small></article>
+        <article class="skill-card"><div class="skill-icon">⌘</div><p class="card-label">DATABASE</p><h3>SQL</h3><p>เคยเรียนรู้พื้นฐานฐานข้อมูลและทดลองเขียนคำสั่ง SQL เพื่อจัดการและเรียกดูข้อมูล</p><div class="skill-bar"><i style="width:45%"></i></div><small>LEARNING</small></article>
+        <article class="skill-card"><div class="skill-icon">◇</div><p class="card-label">PROCESS</p><h3>Software Engineering</h3><p>เข้าใจแนวคิดเบื้องต้นเกี่ยวกับกระบวนการและหลักการพัฒนาซอฟต์แวร์จากรายวิชา</p><div class="skill-bar"><i style="width:50%"></i></div><small>FOUNDATION</small></article>
+        <article class="skill-card"><div class="skill-icon">文</div><p class="card-label">LANGUAGE</p><h3>English</h3><p>สามารถใช้ภาษาอังกฤษในระดับปานกลาง และกำลังพัฒนาทักษะเพิ่มเติม</p><div class="skill-bar"><i style="width:55%"></i></div><small>INTERMEDIATE</small></article>
+      </div>
+      <p class="note">หมายเหตุ: แถบแสดงระดับเป็นภาพประกอบโดยประมาณ สามารถปรับให้ตรงกับความสามารถจริงได้</p>
+    </section>
+
+    <section class="section content-section alt-section" id="projects">
+      <div class="section-heading"><p class="eyebrow">04 / SELECTED WORK</p><h2>MY <span>PROJECTS.</span></h2></div>
+      <div class="project-list">
+        <article class="project-card featured">
+          <div class="project-visual game-visual"><div class="game-symbol">ROD<span>✦</span></div><div class="visual-caption">IN DEVELOPMENT / PERSONAL PROJECT</div></div>
+          <div class="project-info"><p class="card-label">01 — GAME DEVELOPMENT / CONCEPT DESIGN</p><h3>REALM OF DESIRE</h3><p>โปรเจกต์เกม 3D Fantasy Action RPG ที่พัฒนาด้วยตนเอง รับผิดชอบการออกแบบแนวคิด เนื้อเรื่อง โลกและตัวละคร รวมถึงการวางแผนระบบเกม เช่น Combat, Quest, Puzzle และ Exploration</p><div class="chips"><span>GAME DESIGN</span><span>WORLD BUILDING</span><span>SYSTEM DESIGN</span></div><small class="project-status"><i></i> IN DEVELOPMENT</small></div>
+        </article>
+        <article class="project-card">
+          <div class="project-visual web-visual"><div class="browser"><div class="browser-top"><i></i><i></i><i></i></div><div class="browser-content"><b>HELLO<br>WORLD<span>.</span></b><div></div><div></div></div></div></div>
+          <div class="project-info"><p class="card-label">02 — WEB DEVELOPMENT / PRACTICE</p><h3>PERSONAL WEBSITE</h3><p>เว็บไซต์แนะนำตัวที่สร้างขึ้นเพื่อฝึกฝนการใช้ HTML และ CSS พร้อมจัดวางเนื้อหาและออกแบบส่วนต่าง ๆ ของหน้าเว็บไซต์</p><div class="chips"><span>HTML</span><span>CSS</span></div><small class="project-status"><i></i> PRACTICE PROJECT</small></div>
+        </article>
+      </div>
+      <p class="note">ผลงานที่แสดงประกอบด้วยโปรเจกต์ส่วนตัวและงานฝึกฝนจากการเรียน ยังอยู่ในช่วงพัฒนาและสะสมประสบการณ์</p>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="contact-bg">CONTACT</div>
+      <div class="section-heading"><p class="eyebrow">05 / GET IN TOUCH</p><h2>LET'S <span>CONNECT.</span></h2></div>
+      <p class="contact-copy">ขอบคุณที่เข้ามาเยี่ยมชมเว็บไซต์แนะนำตัวของผม<br>หากต้องการติดต่อ สามารถเพิ่มช่องทางของคุณได้ด้านล่างนี้</p>
+      <div class="contact-grid">
+        <a class="contact-item" href="mailto:your.email@example.com"><small>EMAIL</small><strong>your.email@example.com</strong><span>↗</span></a>
+        <a class="contact-item" href="https://github.com/yourusername" target="_blank" rel="noreferrer"><small>GITHUB</small><strong>github.com/yourusername</strong><span>↗</span></a>
+        <div class="contact-item"><small>LOCATION</small><strong>Udon Thani, Thailand</strong><span>+</span></div>
+      </div>
+      <footer><span>© 2026 YOUR NAME</span><span>DESIGNED TO LEARN. BUILT TO GROW. <b>■</b></span><a href="#home">BACK TO TOP ↑</a></footer>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
